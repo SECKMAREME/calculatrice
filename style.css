@@ -1,0 +1,78 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    color: white;
+}
+.calculatrice{
+    background-color: black;
+    border-radius: 25px;
+    width: 380px;
+    padding: 20px;
+}
+.texte{
+    border-radius: 50%;
+    background-color: rgb(238, 199, 199);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.ecran{
+    background-color: gray;
+    border-radius: 5px;
+    border: none;
+    width: 97%;
+    height: 80px;
+    text-align: right;
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: white;
+}
+.boutons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+button{
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.gray{
+    background-color: gray;
+        font-weight: bold;
+}
+.orange{
+    background-color: orange;
+    color: white;
+        font-weight: bold;/* pour mettre en gras*/
+}
+.chiffre{
+    color: white;
+    background-color: rgba(150, 147, 147, 0.096);
+    font-weight: bold;
+}
+.chiffre0{
+     grid-column: span 2; /*pour prendre des colonnes et le span 2 preciser le nombre de colonnes qu'on va prendre*/
+    width: 88%;
+    border-radius: 50px;
+    text-align: left;
+    padding-left: 25px;
+}
+.gray:hover{
+    background-color: white;
+}
+.orange:hover{
+    background-color: rgb(244, 197, 110);
+}
+.chiffre:hover{
+    background-color: rgb(174, 172, 172);
+}
